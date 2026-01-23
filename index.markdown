@@ -5,6 +5,7 @@
 
 layout: home
 title: Welcome
+order: 1
 ---
 
 # <span style='color:red'>**\*\*NOT FINALIZED\*\*** </span> <!-- remove this line for final product -->
@@ -25,9 +26,9 @@ Welcome to your new home! Freshly painted and thoughtfully renovated space locat
 - Dedicated off-street parking for 2 vehicles directly outside the back door. Guest spots are available.
 - Dry basement with washer/dryer can be used for storage (built in shelving included), home gym, or a hobby room (500 sq ft)
 - Large eat-in kitchen with 2 large closets
-- 2 floors of living area: 
+- 2 floors of living area (1,000 sq ft): 
     - Floor 1: Living Room, Eat-in Kitchen 
-    - Floor 2: 2 Bedrooms/1 Full Bath (1,000 sq ft)
+    - Floor 2: 2 Bedrooms/1 Full Bath
 - Bright, airy living room area
 - Bathroom with newly refinished tub/shower
 - Bedroom 1: 15.5'x 10.5' with two large closets 
@@ -60,14 +61,13 @@ Welcome to your new home! Freshly painted and thoughtfully renovated space locat
 
 ### Lease Terms
 
-- Security deposit: 1 month's rent ($2,300)
+- Security deposit: 1 month's rent ($2,300.00)
 - Last month's rent: $2,300.00
 - First month's rent ($2,300.00) due the day before keys handover
 - No application fee
 - Proof of income, credit/background check, and references (professional, employer, past landlords) required
 - Renter's insurance required
 - 12-month lease
-- **Schedule a viewing:** 33VillaRoad@gmail.com
 
 ---
 
@@ -87,14 +87,9 @@ I know this was talked about, but it never really got pushed, so just commenting
 
 ## Contact Information
 
-For inquiries or to schedule a viewing, please contact:
+For inquiries or to schedule a viewing, please contact Suzanne:
 
-- **Email:** 33villaroad@gmail.com
+- **Email:** <a href="mailto:33villaroad@gmail.com?subject=Condo%20Rental%20Application" style="display:inline-block; border-radius:6px; text-decoration:none; font-weight:bold;">33villaroad@gmail.com</a>
 - **Address:** 33 Villa Road, Westbrook, ME, 04092
-
----
-
-## Apply to Live Here
-
-<span style="color:red">**\*\*button should work to open the users configured email service\*\***</span><br>
-<a href="mailto:33villaroad@gmail.com?subject=Condo%20Rental%20Application" class="apply-button" style="display:inline-block; padding:12px 24px; background:#007bff; color:#fff; border-radius:6px; text-decoration:none; font-weight:bold;">Apply Now</a>
+<br>
+<!-- <a href="mailto:33villaroad@gmail.com?subject=Condo%20Rental%20Application" class="apply-button" style="display:inline-block; padding:12px 24px; background:#007bff; color:#fff; border-radius:6px; text-decoration:none; font-weight:bold;">Email</a> -->
