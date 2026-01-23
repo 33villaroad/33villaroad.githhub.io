@@ -2,6 +2,7 @@
 layout: page
 title: Gallery
 permalink: /gallery/
+order: 2
 ---
 
 <div class="pswp-gallery" id="property-gallery">
@@ -20,9 +21,6 @@ permalink: /gallery/
 	<a href="/assets/images/IMG_4468.JPEG" data-pswp-width="1200" data-pswp-height="800" data-pswp-title="Kitchen angle 2">
 		<img src="/assets/images/IMG_4468.JPEG" alt="Kitchen angle 2" style="width:300px; margin:10px;" />
 	</a>
-	<!-- <a href="/assets/images/IMG_4469.JPEG" data-pswp-width="800" data-pswp-height="1200" data-pswp-title="Kitchen angle 3">
-		<img src="/assets/images/IMG_4469.JPEG" alt="kitchen angle 3" style="width:300px; margin:10px;" />
-	</a> -->
 	<a href="/assets/images/IMG_4470.JPEG" data-pswp-width="800" data-pswp-height="1200" data-pswp-title="Kitchen angle 4">
 		<img src="/assets/images/IMG_4470.JPEG" alt="kitchen angle 4" style="width:300px; margin:10px;" />
 	</a>
@@ -32,23 +30,14 @@ permalink: /gallery/
 	<a href="/assets/images/IMG_4472.JPEG" data-pswp-width="1200" data-pswp-height="800" data-pswp-title="Kitchen angle 6">
 		<img src="/assets/images/IMG_4472.JPEG" alt="kitchen angle 6" style="width:300px; margin:10px;" />
 	</a>
-	<a href="/assets/images/IMG_4473.JPEG" data-pswp-width="1200" data-pswp-height="800" data-pswp-title="Kitchen into Living room">
-		<img src="/assets/images/IMG_4473.JPEG" alt="kitchen into living room" style="width:300px; margin:10px;" />
-	</a>
 	<a href="/assets/images/IMG_4477.JPEG" data-pswp-width="1200" data-pswp-height="800" data-pswp-title="kitchen view out back">
 		<img src="/assets/images/IMG_4477.JPEG" alt="Kitchen view out back" style="width:300px; margin:10px;" />
 	</a>
 	<a href="/assets/images/IMG_4479.JPEG" data-pswp-width="1200" data-pswp-height="800" data-pswp-title="Dining area view out back">
 		<img src="/assets/images/IMG_4479.JPEG" alt="Dining area view out back" style="width:300px; margin:10px;" />
 	</a>
-	<a href="/assets/images/IMG_4408.JPEG" data-pswp-width="1200" data-pswp-height="800" data-pswp-title="Master bedroom angle 1">
-		<img src="/assets/images/IMG_4408.JPEG" alt="Master angle 1" style="width:300px; margin:10px;" />
-	</a>
-	<a href="/assets/images/IMG_4409.JPEG" data-pswp-width="1200" data-pswp-height="800" data-pswp-title="Master Bedroom angle 2">
-		<img src="/assets/images/IMG_4409.JPEG" alt="master Bedroom angle 2" style="width:300px; margin:10px;" />
-	</a>
-	<a href="/assets/images/IMG_4439.JPEG" data-pswp-width="1200" data-pswp-height="800" data-pswp-title="Master Bedroom angle 3">
-		<img src="/assets/images/IMG_4439.JPEG" alt="master Bedroom angle 3" style="width:300px; margin:10px;" />
+	<a href="/assets/images/IMG_4473.JPEG" data-pswp-width="1200" data-pswp-height="800" data-pswp-title="Kitchen into Living room">
+		<img src="/assets/images/IMG_4473.JPEG" alt="kitchen into living room" style="width:300px; margin:10px;" />
 	</a>
 	<a href="/assets/images/IMG_4436.JPEG" data-pswp-width="1200" data-pswp-height="800" data-pswp-title="Living room angle 1">
 		<img src="/assets/images/IMG_4436.JPEG" alt="living room angle 1" style="width:300px; margin:10px;" />
@@ -59,14 +48,23 @@ permalink: /gallery/
 	<a href="/assets/images/IMG_4438.JPEG" data-pswp-width="1200" data-pswp-height="800" data-pswp-title="Stairs bottom">
 		<img src="/assets/images/IMG_4438.JPEG" alt="Stairs bottom" style="width:300px; margin:10px;" />
 	</a>
+	<a href="/assets/images/IMG_4443.JPEG" data-pswp-width="1200" data-pswp-height="800" data-pswp-title="Upstairs hall angle 1">
+		<img src="/assets/images/IMG_4443.JPEG" alt="upstairs hall angle 1" style="width:300px; margin:10px;" />
+	</a>
+	<a href="/assets/images/IMG_4408.JPEG" data-pswp-width="1200" data-pswp-height="800" data-pswp-title="Master bedroom angle 1">
+		<img src="/assets/images/IMG_4408.JPEG" alt="Master angle 1" style="width:300px; margin:10px;" />
+	</a>
+	<a href="/assets/images/IMG_4409.JPEG" data-pswp-width="1200" data-pswp-height="800" data-pswp-title="Master Bedroom angle 2">
+		<img src="/assets/images/IMG_4409.JPEG" alt="master Bedroom angle 2" style="width:300px; margin:10px;" />
+	</a>
+	<a href="/assets/images/IMG_4439.JPEG" data-pswp-width="1200" data-pswp-height="800" data-pswp-title="Master Bedroom angle 3">
+		<img src="/assets/images/IMG_4439.JPEG" alt="master Bedroom angle 3" style="width:300px; margin:10px;" />
+	</a>
 	<a href="/assets/images/IMG_4441.JPEG" data-pswp-width="1200" data-pswp-height="800" data-pswp-title="Bedroom angle 1">
 		<img src="/assets/images/IMG_4441.JPEG" alt="Bedroom angle 1" style="width:300px; margin:10px;" />
 	</a>
 	<a href="/assets/images/IMG_4442.JPEG" data-pswp-width="1200" data-pswp-height="800" data-pswp-title="Bedroom angle 2">
 		<img src="/assets/images/IMG_4442.JPEG" alt="Bedroom angle 2" style="width:300px; margin:10px;" />
-	</a>
-	<a href="/assets/images/IMG_4443.JPEG" data-pswp-width="1200" data-pswp-height="800" data-pswp-title="Upstairs hall angle 1">
-		<img src="/assets/images/IMG_4443.JPEG" alt="upstairs hall angle 1" style="width:300px; margin:10px;" />
 	</a>
 	<a href="/assets/images/IMG_4444.JPEG" data-pswp-width="1200" data-pswp-height="800" data-pswp-title="Bathroom angle 1">
 		<img src="/assets/images/IMG_4444.JPEG" alt="bathroom angle 1" style="width:300px; margin:10px;" />
