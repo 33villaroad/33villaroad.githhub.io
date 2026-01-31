@@ -8,8 +8,6 @@ title: Welcome
 order: 1
 ---
 
-# <span style='color:red'>**\*\*NOT FINALIZED\*\*** </span> <!-- remove this line for final product -->
-
 <!-- ![Front view 1](/assets/images/IMG_4482.JPEG){: style="width:100%; height:auto; display:block; margin:0; padding:0;" } -->
 ![Tree view](/assets/images/tree-view.jpg){: style="width:100%; height:auto; display:block; margin:0; padding:0;" }
 
