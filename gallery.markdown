@@ -15,15 +15,15 @@ order: 2
 	<a href="/assets/images/IMG_4116.JPEG" data-pswp-width="800" data-pswp-height="1200" data-pswp-title="Back Entrance">
 		<img src="/assets/images/IMG_4116.JPEG" alt="Back Entrance" style="width:300px; margin:10px;" />
 	</a>
-	<a href="/assets/images/IMG_4463.JPEG" data-pswp-width="800" data-pswp-height="1200" data-pswp-title="Kitchen angle 1">
+	<!-- <a href="/assets/images/IMG_4463.JPEG" data-pswp-width="800" data-pswp-height="1200" data-pswp-title="Kitchen angle 1">
 		<img src="/assets/images/IMG_4463.JPEG" alt="Kitchen angle 1" style="width:300px; margin:10px;" />
 	</a>
 	<a href="/assets/images/IMG_4468.JPEG" data-pswp-width="1200" data-pswp-height="800" data-pswp-title="Kitchen angle 2">
 		<img src="/assets/images/IMG_4468.JPEG" alt="Kitchen angle 2" style="width:300px; margin:10px;" />
-	</a>
+	</a> 
 	<a href="/assets/images/IMG_4470.JPEG" data-pswp-width="800" data-pswp-height="1200" data-pswp-title="Kitchen angle 4">
 		<img src="/assets/images/IMG_4470.JPEG" alt="kitchen angle 4" style="width:300px; margin:10px;" />
-	</a>
+	</a> -->
 	<a href="/assets/images/IMG_4471.JPEG" data-pswp-width="1200" data-pswp-height="800" data-pswp-title="Kitchen angle 5">
 		<img src="/assets/images/IMG_4471.JPEG" alt="kitchen angle 5" style="width:300px; margin:10px;" />
 	</a>
