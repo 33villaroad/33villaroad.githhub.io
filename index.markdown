@@ -22,33 +22,22 @@ Welcome to your new home! Freshly painted and thoughtfully renovated space locat
 
 ### Rental Details
 
-**Features:**
 - Dedicated off-street parking for 2 vehicles directly outside the back door. Guest spots are available.
 - Dry basement with washer/dryer can be used for storage (built in shelving included), home gym, or a hobby room (500 sq ft)
-- Large eat-in kitchen with 2 large closets
 - 2 floors of living area (1,000 sq ft): 
     - Floor 1: Living Room, Eat-in Kitchen 
     - Floor 2: 2 Bedrooms/1 Full Bath
-- Bright, airy living room area
-- Bathroom with newly refinished tub/shower
-- Bedroom 1: 15.5'x 10.5' with two large closets 
-    - Closet 1: 5'7" x 5'7" 
-    - Closet 2: 5'x3'
-- Bedroom 2: 11'x 11' with one large closet (5'10" x 2')
+- Bedroom 1: 15.5'x 10.5'
+- Bedroom 2: 11'x 11' 
 - Outdoor private patio area
 - Clean, quiet building surrounded by trees, walking path in the back
-
-**Amenities:**
-- Freshly painted throughout the entire condo
 - Efficient heat/cool pump plus electric baseboards in each room
 - Curbside trash and recycling pick-up (to be put out by tenant)
-- Snow removal provided for parking lot and front walk by property management - landlord provides shovel for tenant use for back patio and back stairs. Property Management provides bins of sand/salt for tenant use.
-- Lawns maintained by property management
 - Landlord lives locally
 - Appliances include Dishwasher, Refrigerator, Stove, Microwave, & Washer/Dryer in unit
-- New exterior lighting & doorbells
-- New kitchen countertop
-- New bathroom sink, toilet, and flooring
+- No pets
+- No smoking
+
 
 ### Utilities
 
@@ -56,13 +45,12 @@ Welcome to your new home! Freshly painted and thoughtfully renovated space locat
 - Electricity (including heating/cooling) and Internet
   - Average electrical: $234.21 (includes heating/cooling and is averaged over the last 12 months, January-December 2025 for 1 tenant who worked from home)
 
-**Landlord covers:**
-- Property HOA, Water, and Sewer
+<!-- **Landlord covers:**
+- Property HOA, Water, and Sewer -->
 
 ### Lease Terms
 
 - Security deposit: 1 month's rent ($2,300.00)
-- Last month's rent: $2,300.00
 - First month's rent ($2,300.00) due the day before keys handover
 - No application fee
 - Proof of income, credit/background check, and references (professional, employer, past landlords) required
